@@ -1,5 +1,5 @@
 [[Home|Home]]<br>
-***<br>
+<hr>
 [[Voraussetzungen|Voraussetzungen]]<br>
 [[Inbetriebnahme|Inbetriebnahme]]<br>
 [[Hardware|Hardware]]<br>
