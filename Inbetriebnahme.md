@@ -61,8 +61,6 @@ Schließt man mehrere LED-Stränge parallel an einen LED-Kanal, so erhöht sich 
 
 Der Anschluss der LEDs wird als Schaltplan im Handbuch des LED-Moduls gezeigt. Die LEDs samt Vorwiderstand hängen mit einer Seite an der LED-Spannung (bis 40V) und auf der anderen Seite an einem LED-Kanal des Moduls. Welche LED-Seite man wo anschließen muss, ist wie bei allen Dioden-Arten entscheidend! LED-Leisten sind üblicherweise entsprechende beschriftet. Bei einzelnen LEDs kann man das leicht je nach Bauform ergoogeln.
 
-Sind die LEDs angeschlossen, geht's auf der Softwareseite weiter. 
-
 
 ## Aufbau des Weihnachtsbaumes
 
@@ -76,3 +74,5 @@ Die LED-Strip-Elemente sind in 10 Segmenten angeordnet (10*3 Kanäle). Einerseit
 Das Ergebnis im Modus "Standard-Baum" sieht so aus:
 
 ![tree-lit](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/blob/master/pics/bild4-2.jpg)
+
+Sind die LEDs angeschlossen, geht's auf der Softwareseite weiter.
