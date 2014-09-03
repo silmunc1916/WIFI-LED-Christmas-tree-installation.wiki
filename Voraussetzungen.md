@@ -1,5 +1,3 @@
-# Voraussetzungen
-
 ## Benötigte Komponenten
 
 * ein Raspberry Pi mit SD-Speicherkarte
