@@ -7,7 +7,7 @@ Achtung: das Wiki ist noch unvollständig!
 ## Inhalt
 1.  Einführung
 2.  [[Voraussetzungen|Voraussetzungen]]
-3.  Inbetriebnahme
+3.  [[Inbetriebnahme|Inbetriebnahme]]
 4.  Steuerung
 5.  Erfahrungen aus dem Betrieb
 
