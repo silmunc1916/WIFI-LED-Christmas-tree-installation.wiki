@@ -1,11 +1,6 @@
-[[Home|Home]]
-
-***
-
-[[Voraussetzungen|Voraussetzungen]]
-
-[[Inbetriebnahme|Inbetriebnahme]]
-
-[[Hardware|Hardware]]
-
-[[Software|Software]]
+[[Home|Home]]<br>
+***<br>
+[[Voraussetzungen|Voraussetzungen]]<br>
+[[Inbetriebnahme|Inbetriebnahme]]<br>
+[[Hardware|Hardware]]<br>
+[[Software|Software]]<br>
