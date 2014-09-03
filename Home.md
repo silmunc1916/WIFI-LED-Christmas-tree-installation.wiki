@@ -6,8 +6,7 @@ Achtung: das Wiki ist noch unvollständig!
 
 ## Inhalt
 1.  Einführung
-2.  [Voraussetzungen](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/wiki/Voraussetzungen)
-[[Voraussetzungen|Voraussetzungen]]
+2.  [[Voraussetzungen|Voraussetzungen]]
 3.  Inbetriebnahme
 4.  Steuerung
 5.  Erfahrungen aus dem Betrieb
