@@ -63,3 +63,16 @@ Der Anschluss der LEDs wird als Schaltplan im Handbuch des LED-Moduls gezeigt. D
 
 Sind die LEDs angeschlossen, geht's auf der Softwareseite weiter. 
 
+
+## Aufbau des Weihnachtsbaumes
+
+Der fertige Aufbau besteht passenderweise aus der Verpackung des Playmobil-Adventkalenders und sieht so aus (ca. 50x90cm):
+
+![tree](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/blob/master/pics/bild4-1.jpg)
+
+Die LED-Strip-Elemente sind in 10 Segmenten angeordnet (10*3 Kanäle). Einerseits, weil die LED-Kanäle nur jeweils mit maximal 100mA Strom belastet werden dürfen und anderseits so ein paar grafische Spielereien möglich sind. Dafür mußte ein 2. LED-Controller an den I2C-Bus geängt werden. Wie im Handbuch beschrieben, wurde eine Adressleitung umkonfiguriert (A3 durchtrennt und auf Masse gelegt), um eine vom 1. LED-Controller unterschiedliche Adresse zu erhalten. Im Auslieferungszustand haben alle LED-Controller die gleiche Adresse und können somit ohne Änderung nicht am selben I2C-Bus betrieben werden. Somit ist der 2. LED-Controller unter der I2C-Adresse 06h erreichbar.
+
+
+Das Ergebnis im Modus "Standard-Baum" sieht so aus:
+
+![tree-lit](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/blob/master/pics/bild4-2.jpg)
