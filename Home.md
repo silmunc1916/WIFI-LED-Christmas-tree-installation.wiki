@@ -2,6 +2,8 @@
 
 ![project title](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/blob/master/pics/bild1-1.jpg)
 
+Achtung: das Wiki ist noch unvollständig!
+
 ## Inhalt
 1.  Einführung
 2.  [Voraussetzungen](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/wiki/Voraussetzungen)
