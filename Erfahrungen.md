@@ -1,0 +1,6 @@
+# Erfahrungen aus dem Betrieb
+
+Die WRWLB-Installation verrichtet brav seine Dienste - den ganzen Dezember im 24 Stunden Dauereinsatz. Da ich die LEDs nur mit 20% der möglichen Helligkeit ansteuere (und selbst das ist in der Nacht noch sehr hell), ist auch keine Kühlung der LED-Controller notwendig. Sie werden nicht einmal warm.
+
+In den Stromversorgungsadapter habe ich noch einen Stecker zur Versorgung des USB-Hubs eingelötet. Der USB-Hub ist wird verwendet, um den Strombedarf des WLAN-Sticks zu decken. Das wäre direkt an den USB-Ports des Pi je nach eingesetztem WLAN-Stick nicht immer möglich. Die Hintergründe dazu kann man im [Raspberry Pi Wiki](http://elinux.org/RPi_Hardware#Power_Supply_Problems) unter "Power Supply Problems" nachlesen.
+Die gesamte Installation wird aus dem Schaltnetzteil des LED-Streifens mit Strom versorgt. Die benötigten Spannungen werden daraus mit Schaltwandlern erzeugt, sodass die Schaltung genausogut aus einem Akku (8V aufwärts) gespeist werden könnte, ohne am System zu verändern. 
