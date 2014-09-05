@@ -39,7 +39,8 @@ mögliche Werte:
 * 0x55 für LEDs an auf 100%
 * 0xaa für LEDs an mit individuellen Helligkeit des jeweiligen LED-Kanals
 * 0xff für LEDs an mit individuellen Helligkeit des jeweiligen LED-Kanals samt Gesamthelligkeit oder Blinken
-* individuellen Helligkeit des jeweiligen LED-Kanals setzen:
+
+Individuellen Helligkeit des jeweiligen LED-Kanals setzen:
 
     i2cset -y 0 0x0e 0x02 0xff 
 LED Kanal 0 100% an -> blau
