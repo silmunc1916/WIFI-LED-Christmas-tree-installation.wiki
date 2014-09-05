@@ -22,3 +22,5 @@ Der LED-Strip hatte ein einfaches Steuerungsmodul mit Infrarot-Fernbedienung. Ab
 ### Ziel
 
 Das Konstrukt, einmal fertig, soll einem kleinen grünen Weihnachtsbaum mit roten Kerzen, gelben Lichtern und einem Stern ähneln und ein paar Farbspielereien ermöglichen.
+
+Weiter: [[Voraussetzungen|Voraussetzungen]]
