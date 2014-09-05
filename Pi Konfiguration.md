@@ -8,6 +8,6 @@ Es wird ein Raspberry Pi mit dem aktuellen, offiziellen Raspbian Image benötigt
 In folgendem Link ist schön beschrieben, wie man I2C im Raspbian-Linux aktiviert:
 http://quick2wire.com/articles/physical-python-part-1/ 
 oder auch hier: 
-http://learn.adafruit.com/adafruit-16-ch…your-pi-for-i2c 
+https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/configuring-your-pi-for-i2c
 
 Weiter: [[Funktionen des LED-Controllers|Funktionen-LEDController]]
