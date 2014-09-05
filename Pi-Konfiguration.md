@@ -10,4 +10,10 @@ http://quick2wire.com/articles/physical-python-part-1/
 oder auch hier: 
 https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/configuring-your-pi-for-i2c
 
+
+## Installation i2c-tools
+    apt-get install i2c-tools
+
+
+
 Weiter: [[Funktionen des LED-Controllers|Funktionen-LEDController]]
