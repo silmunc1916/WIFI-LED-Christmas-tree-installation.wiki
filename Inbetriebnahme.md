@@ -78,4 +78,4 @@ Das Ergebnis im Modus "Standard-Baum" sieht so aus:
 
 ![tree-lit](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/blob/master/pics/bild4-2.jpg)
 
-Sind die LEDs angeschlossen, [[geht's auf der Softwareseite mit der Steuerung weiter |Software]].
+Sind die LEDs angeschlossen, [[geht's auf der Softwareseite weiter |Pi-Konfiguration]].
