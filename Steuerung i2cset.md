@@ -73,6 +73,30 @@ Die Bedeutung der einzelnen Befehlsoptionen:
 
 Das kann natürlich auch für alle 16 Kanäle in einem Befehl gemacht werden, indem man die entsprechend Werte vor dem "i" einfügt
 
+**Blinken**
 
+    i2cset -y 0 0x0e 0x01 0x25 
+MODE2 für Blinken setzen (00100101 = 0x25 die Beschreibung der einzelnen bits siehe Datenblatt)
+
+    i2cset -y 0 0x0e 0x14 0xff
+ LED-Output für LED-Kanal 0-3 auf 0xff stellen. nur dann blinken alle LEDs.
+
+    i2cset -y 0 0x0e 0x13 0x10
+-> die Blinkfrequenz im Frequenzregister setzen
+
+    i2cset -y 0 0x0e 0x12 0x80
+-> das Register für die globale Helligkeit definiert im Blinmodus das Verhältnis von Einschaltdauer zu Ausschaltdauer des Blinkvorganges. 0x80 (128) bedeutet hier, dass die LEDs gleichlange ein- wie ausgeschalten sind.
+
+Bei RGB-LEDs kann natürlich auch zwischen den Farben hin und hergeblinkt werden, indem das Bit-Muster für die LED-Kanäle entsprechend gesetzt wird:
+
+    i2cset -y 0 0x0e 0x14 0x77
+ -> LED output: Blinkt von rot auf orange in meiner Konstellation!!!!
+
+**Software Reset**
+
+    i2cset -y 0 0x03 0xa5 0x5a i
+
+* 0x03: die Software Reset Adresse der LED-Controller
+* 0xa5 0x5a: die spezielle Befehlsfolge für den Software Reset. 
 
 Weiter: [[Steuerung per Python|Steuerung-Python]]
