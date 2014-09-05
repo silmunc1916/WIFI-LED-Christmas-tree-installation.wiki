@@ -7,3 +7,5 @@
 * dünne Kabel für die Vebindungen der LED-Stip-elemente (ein altes Druckerkabel ausgeschlachtet)
 * heller Karton für die Stützkonstruktion
 * Löt-Ausrüstung
+
+Weiter: [[Inbetriebnahme|Inbetriebnahme]]
