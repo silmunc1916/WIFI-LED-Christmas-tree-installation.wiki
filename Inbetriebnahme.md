@@ -25,9 +25,11 @@ Weiß und Grün werden nicht gebraucht und daher werden sie gut isoliert. Über 
 ![microusbvsupply](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/blob/master/pics/bild2-1.jpg)
 
 
-## Anschluss LED-Controller Modul am Raspberry Pi
+## Anschluss LED-Controller Modul an Raspberry Pi
 
 Wenn die Spannungsversorgung für das Raspberry Pi und das LED-Modul sichergestellt ist, wird es Zeit, sich um den I2C-Bus zu kümmern. Die Signale SDA, SCL und GND vom Raspberry GPIO Port müssen mit dem LED-Controller-Modul verbunden werden.
+
+Im [Raspberry Pi Wiki](http://elinux.org/Rpi_Low-level_peripherals#General_Purpose_Input.2FOutput_.28GPIO.29) ist zu sehen, wie man das Raspberry Pi mit dem LED-Controller verbindet. Zu beachten ist dabei, dass in der Revision 2 des Raspberry Pi Boards hier der I2C-Bus Nummer 1 zu finden ist, auf den älteren Boards aber I2C-Bus Nummer 0. Das ist später für die Ansteuerung durch die Software wichtig.
 
 
 | PI | Bezeichnung am LED-Controller-Modul |
@@ -36,7 +38,8 @@ Wenn die Spannungsversorgung für das Raspberry Pi und das LED-Modul sichergeste
 | SCL | SC der Takt |
 | GND | Gn die gemeinsame Masse |
 
-"+" wird mit den eigens bereitgestellten 3,3V verbunden und Oe sollte wie erwähnt auf Masse hängen, wenn man damit nichts anderes vor hat.
+"+" wird mit den eigens bereitgestellten 3,3V verbunden
+"Oe" sollte wie erwähnt auf Masse hängen, wenn man damit nichts anderes vor hat.
 
 +, Gn, SD, SC und Oe sind am LED-Modul doppelt vorhanden, sodass man hier sofort weitere LED-Module anschließen könnte.
 
