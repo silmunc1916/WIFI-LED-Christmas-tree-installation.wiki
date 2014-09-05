@@ -26,7 +26,8 @@ Die Bedeutung der einzelnen Befehlsoptionen:
 
 Diese Konfiguration gleich für alle LED-Controller am Bus durchführen:
 
-`i2cset -y 0 0x70 0x00 0x81`
+    i2cset -y 0 0x70 0x00 0x81
+
 Der Befehl unterscheidet sich nur durch die angegebene I2C-Adresse 0x70, die "All Call"-Adresse des LED-Chips. Über diese Adresse nimmt den Befehl jedes am I2C-Bus hängende LED-Controller-Modul des gleichen Typs entgegen.
 
 LED-Output für LED-Kanal 0-3 aktivieren:
@@ -42,13 +43,13 @@ mögliche Werte:
 
 Individuellen Helligkeit des jeweiligen LED-Kanals setzen:
 
-`i2cset -y 0 0x0e 0x02 0xff `
+`i2cset -y 0 0x0e 0x02 0xff`
 LED Kanal 0 100% an -> blau
 
-i2cset -y 0 0x0e 0x03 0xff 
-`LED Kanal 1 100% an -> rot`
+`i2cset -y 0 0x0e 0x03 0xff`
+LED Kanal 1 100% an -> rot
 
-`i2cset -y 0 0x0e 0x04 0xff `
+`i2cset -y 0 0x0e 0x04 0xff`
 LED Kanal 2 100% an -> grün
 
 Die Bedeutung der einzelnen Befehlsoptionen:
