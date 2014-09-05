@@ -1,6 +1,7 @@
 # Software
 
-Raspberry Pi Voraussetzungen konfigurieren
+Raspberry Pi vorbereiten
+[[Raspberry Pi vorbereiten|Pi-Konfiguration]]
 
 ### Steuerung
 * [[Funktionen des LED-Controllers|Funktionen-LEDController]]
