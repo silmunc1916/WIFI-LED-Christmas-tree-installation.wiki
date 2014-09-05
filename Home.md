@@ -8,7 +8,7 @@ Achtung: das Wiki ist noch unvollständig!
 1.  Einführung
 2.  [[Voraussetzungen|Voraussetzungen]]
 3.  [[Inbetriebnahme|Inbetriebnahme]]
-4.  [[Steuerung|Software]]
+4.  [[Steuerung|Software#steuerung]]
 5.  [[Erfahrungen aus dem Betrieb|Erfahrungen]]
 
 
