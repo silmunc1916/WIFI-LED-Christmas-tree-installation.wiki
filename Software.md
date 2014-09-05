@@ -1,6 +1,5 @@
 # Software
 
-Raspberry Pi vorbereiten
 [[Raspberry Pi vorbereiten|Pi-Konfiguration]]
 
 ### Steuerung
