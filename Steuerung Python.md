@@ -49,6 +49,13 @@ Um den Nutzen noch etwas zu erhöhen, jetzt die ganzen Funktionen der [[Steuerun
 
 
 ## Verwendetes Python-Script
-Das Python-Script funktioniert als Server im Netzwerk (tcp) und nimmt über LAN oder WLAN Steuerungsbefehle entgegen. Das Script wird beim Systemstart gestartet - mit "root"-Rechten. Das ist zwar nicht perfekt, aber wer das hacken will, soll es tun. Die Weihnachtsbeleuchtung hat ihr eigenes, abgeschottetes Netzwerk.
+Das Python-Script ledserver.py funktioniert als Server im Netzwerk (tcp) und nimmt über LAN oder WLAN Steuerungsbefehle entgegen. Das Script wird beim Systemstart gestartet - mit "root"-Rechten. Das ist zwar nicht perfekt, aber wer das hacken will, soll es tun. Die Weihnachtsbeleuchtung hat ihr eigenes, abgeschottetes Netzwerk.
+
+| ledserver.py | Hauptprogramm mit dem tcp-socket, command-parsing |
+| ledconfig.py | Konfig-File |
+| ledfx.py | Licht-Effekte |
+| ledudp.py | auto-discover |
+
+
 
 Weiter: [[Android Steuerungsprogramm|Steuerung-Android]]
