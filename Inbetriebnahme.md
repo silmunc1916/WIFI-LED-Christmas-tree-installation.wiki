@@ -38,7 +38,7 @@ Im [Raspberry Pi Wiki](http://elinux.org/Rpi_Low-level_peripherals#General_Purpo
 | SCL | SC der Takt |
 | GND | Gn die gemeinsame Masse |
 
-"+" wird mit den eigens bereitgestellten 3,3V verbunden //
+"+" wird mit den eigens bereitgestellten 3,3V verbunden \\
 "Oe" sollte wie erwähnt auf Masse hängen, wenn man damit nichts anderes vor hat.
 
 +, Gn, SD, SC und Oe sind am LED-Modul doppelt vorhanden, sodass man hier sofort weitere LED-Module anschließen könnte.
